@@ -1,4 +1,4 @@
-### This project will always be free of charge for users.
+This project will always be free of charge for users. <br/>
 Founded and sponsored by: <br/>
 Cristian Țone <br/>
 Senior Java Developer <br/>
