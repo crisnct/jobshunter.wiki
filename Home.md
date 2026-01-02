@@ -1,4 +1,4 @@
-### [Tasks](https://trello.com/b/5sqDNDK1/jobshunter-https-githubcom-crisnct-jobshunter)
+### [Milestones](https://github.com/users/crisnct/projects/2)
 ### [JobsHunter LIVE](https://ronin-archesporial-lonnie.ngrok-free.dev)
 ### [Swagger UI](https://ronin-archesporial-lonnie.ngrok-free.dev/swagger-ui/index.html)
 ### [Jobs Hunting Diagram](https://drive.google.com/file/d/1rp5e_XWonkLizL2LfrefI9KfaIG-6aci/view?usp=sharing)
