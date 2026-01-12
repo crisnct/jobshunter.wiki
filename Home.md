@@ -4,4 +4,5 @@
 ### [Jobs Hunting Diagram](https://drive.google.com/file/d/1rp5e_XWonkLizL2LfrefI9KfaIG-6aci/view?usp=sharing)
 ### [DB Diagram](https://drive.google.com/file/d/1NmTcI0YCvhVesb6L7K1rP_X8gCyW2HWk/view?usp=sharing)
 ### [Architecture diagram](https://gitmind.com/app/docs/m6ugwht9)
+### [Custom GPT model for JobsHunter](https://chatgpt.com/g/g-6965091020d08191be97e33b0c665349-jobshunter)
 
